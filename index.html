@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rally 4 Education | Modular Tools for Schools</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Outfit', 'system-ui', 'sans-serif'] },
+          colors: {
+            rally: {
+              blue: '#1a73e8',
+              green: '#1e8e3e',
+              amber: '#f4b400',
+              red: '#d93025',
+              navy: '#222d65'
+            }
+          }
+        }
+      }
+    };
+  </script>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased min-h-screen flex flex-col">
+
+  <!-- Navbar -->
+  <header class="bg-white border-b border-slate-200 sticky top-0 z-20">
+    <div class="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
+      <a href="#top" class="flex items-center gap-2.5">
+        <span class="w-9 h-9 rounded-xl bg-rally-blue text-white flex items-center justify-center font-bold text-lg shadow-sm">R</span>
+        <div class="leading-tight">
+          <span class="font-bold text-slate-900 text-lg tracking-tight">Rally</span>
+          <span class="text-xs font-medium text-slate-500 block -mt-1">4 Education</span>
+        </div>
+      </a>
+      <nav class="hidden sm:flex items-center gap-6 text-sm font-medium text-slate-600">
+        <a href="#live-tools" class="hover:text-rally-blue transition">Live Tools</a>
+        <a href="#roadmap" class="hover:text-rally-blue transition">In Development</a>
+        <a href="privacy.html" class="hover:text-rally-blue transition">Privacy</a>
+        <a href="mailto:hello@rally4ed.com" class="px-4 py-2 rounded-lg bg-rally-blue text-white hover:bg-blue-700 transition shadow-sm">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <main id="top" class="flex-1">
+    <section class="max-w-6xl mx-auto px-6 pt-16 pb-12 text-center">
+      <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-50 text-rally-blue text-xs font-semibold border border-blue-100 mb-5">
+        Built by educators • Modular SIS &amp; LMS ecosystem
+      </span>
+      <h1 class="text-4xl sm:text-5xl font-bold text-slate-900 tracking-tight max-w-3xl mx-auto leading-tight">
+        Practical classroom tools today. <span class="text-rally-blue">A unified SIS tomorrow.</span>
+      </h1>
+      <p class="mt-5 text-lg text-slate-600 max-w-2xl mx-auto">
+        Rally 4 Education is a growing suite of lightweight, educator-first web apps and Google Workspace tools designed to reduce friction in real K–12 classrooms.
+      </p>
+      <div class="mt-8 flex flex-wrap justify-center gap-3">
+        <a href="#live-tools" class="px-6 py-3 rounded-xl bg-rally-blue text-white font-semibold hover:bg-blue-700 transition shadow-sm">Explore Live Tools</a>
+        <a href="#roadmap" class="px-6 py-3 rounded-xl bg-white text-slate-700 font-semibold border border-slate-200 hover:border-slate-300 transition shadow-sm">View SIS Roadmap</a>
+      </div>
+    </section>
+
+    <!-- Live Tools & MVPs -->
+    <section id="live-tools" class="max-w-6xl mx-auto px-6 py-10">
+      <div class="flex items-end justify-between mb-6">
+        <div>
+          <h2 class="text-2xl font-bold text-slate-900">Available Now &amp; MVPs</h2>
+          <p class="text-slate-600 text-sm mt-1">Standalone apps ready to use in your classroom right now.</p>
+        </div>
+      </div>
+
+      <div class="grid gap-6 md:grid-cols-2 lg:grid-cols-4">
+        <!-- Felix -->
+        <a href="https://felix.rally4ed.com" class="group bg-white rounded-2xl p-6 border border-slate-200 shadow-sm hover:shadow-md hover:border-blue-200 transition flex flex-col">
+          <div class="flex items-center justify-between mb-4">
+            <span class="w-10 h-10 rounded-xl bg-blue-50 text-rally-blue flex items-center justify-center font-bold">F</span>
+            <span class="text-xs font-semibold px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-700">Live</span>
+          </div>
+          <h3 class="text-lg font-bold text-slate-900 group-hover:text-rally-blue transition">Felix</h3>
+          <p class="text-sm text-slate-600 mt-1.5 flex-1">
+            AI-powered ICT classroom seating chart generator with drag-and-drop CSV/JSON import and local auto-save.
+          </p>
+          <span class="mt-4 text-sm font-semibold text-rally-blue">Open Felix &rarr;</span>
+        </a>
+
+        <!-- Pep Lite -->
+        <a href="https://cherzek.github.io/pep-lite/" class="group bg-white rounded-2xl p-6 border border-slate-200 shadow-sm hover:shadow-md hover:border-emerald-200 transition flex flex-col">
+          <div class="flex items-center justify-between mb-4">
+            <span class="w-10 h-10 rounded-xl bg-emerald-50 text-rally-green flex items-center justify-center font-bold">P</span>
+            <span class="text-xs font-semibold px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-700">MVP</span>
+          </div>
+          <h3 class="text-lg font-bold text-slate-900 group-hover:text-rally-green transition">Pep Lite</h3>
+          <p class="text-sm text-slate-600 mt-1.5 flex-1">
+            Google Sheets-based PBIS points, positive behavior tracking, and digital voucher redemption for students.
+          </p>
+          <span class="mt-4 text-sm font-semibold text-rally-green">View Pep Lite &rarr;</span>
+        </a>
+
+        <!-- Hive Lite -->
+        <a href="https://cherzek.github.io/hive-lite/" class="group bg-white rounded-2xl p-6 border border-slate-200 shadow-sm hover:shadow-md hover:border-amber-200 transition flex flex-col">
+          <div class="flex items-center justify-between mb-4">
+            <span class="w-10 h-10 rounded-xl bg-amber-50 text-amber-600 flex items-center justify-center font-bold">H</span>
+            <span class="text-xs font-semibold px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-700">MVP</span>
+          </div>
+          <h3 class="text-lg font-bold text-slate-900 group-hover:text-amber-600 transition">Hive Lite</h3>
+          <p class="text-sm text-slate-600 mt-1.5 flex-1">
+            Collaborative class playlist tool with teacher moderation, voting caps, and zero student login required.
+          </p>
+          <span class="mt-4 text-sm font-semibold text-amber-600">View Hive Lite &rarr;</span>
+        </a>
+
+        <!-- Booky / Conference Scheduler -->
+        <a href="https://cherzek.github.io/booky-portal/" class="group bg-white rounded-2xl p-6 border border-slate-200 shadow-sm hover:shadow-md hover:border-amber-200 transition flex flex-col">
+          <div class="flex items-center justify-between mb-4">
+            <span class="w-10 h-10 rounded-xl bg-amber-50 text-rally-amber flex items-center justify-center font-bold">B</span>
+            <span class="text-xs font-semibold px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-700">Live</span>
+          </div>
+          <h3 class="text-lg font-bold text-slate-900 group-hover:text-amber-600 transition">Booky Scheduler</h3>
+          <p class="text-sm text-slate-600 mt-1.5 flex-1">
+            Streamlined parent-teacher conference booking synced directly to Google Sheets for school-wide nights.
+          </p>
+          <span class="mt-4 text-sm font-semibold text-amber-600">Open Scheduler &rarr;</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- In Development -->
+    <section id="roadmap" class="max-w-6xl mx-auto px-6 py-10 pb-20">
+      <div class="mb-6">
+        <h2 class="text-2xl font-bold text-slate-900">In Development for Full Rally</h2>
+        <p class="text-slate-600 text-sm mt-1">Core SIS and LMS modules currently being built toward the unified platform.</p>
+      </div>
+
+      <div class="grid gap-5 md:grid-cols-3">
+        <div class="bg-white rounded-2xl p-6 border border-slate-200 border-dashed">
+          <span class="text-xs font-semibold px-2.5 py-0.5 rounded-full bg-slate-100 text-slate-600">Coming Soon</span>
+          <h3 class="text-base font-bold text-slate-900 mt-3">Attendance &amp; Digital Pass</h3>
+          <p class="text-sm text-slate-600 mt-1">
+            Teacher attendance portal, self-checkout kiosks, single-use override PINs, restroom waitlists, and parent alerts.
+          </p>
+        </div>
+
+        <div class="bg-white rounded-2xl p-6 border border-slate-200 border-dashed">
+          <span class="text-xs font-semibold px-2.5 py-0.5 rounded-full bg-slate-100 text-slate-600">Coming Soon</span>
+          <h3 class="text-base font-bold text-slate-900 mt-3">Prism Gradebook</h3>
+          <p class="text-sm text-slate-600 mt-1">
+            Fast, standards-aligned grading built for transparent family updates and effortless co-teacher workflows.
+          </p>
+        </div>
+
+        <div class="bg-white rounded-2xl p-6 border border-slate-200 border-dashed">
+          <span class="text-xs font-semibold px-2.5 py-0.5 rounded-full bg-slate-100 text-slate-600">Coming Soon</span>
+          <h3 class="text-base font-bold text-slate-900 mt-3">Restorative &amp; IEP Coordination</h3>
+          <p class="text-sm text-slate-600 mt-1">
+            Structured restorative workflows and automated compliance tracking tailored for special education teams.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-white border-t border-slate-200">
+    <div class="max-w-6xl mx-auto px-6 py-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-slate-500">
+      <p>&copy; 2026 Rally 4 Education &bull; Built for the Bronx &amp; Westchester educational community.</p>
+      <div class="flex items-center gap-5">
+        <a href="privacy.html" class="hover:text-slate-800 transition">Privacy Policy</a>
+        <a href="terms.html" class="hover:text-slate-800 transition">Terms of Service</a>
+        <a href="mailto:hello@rally4ed.com" class="hover:text-slate-800 transition">hello@rally4ed.com</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
