@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pep Picker by Rally — Classroom Spinner, Attendance &amp; Grouper</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <style>
+    :root {
+      --blue: #1a73e8;
+      --green: #34a853;
+      --yellow: #fbbc04;
+      --red: #ea4335;
+      --navy: #172554;
+      --text: #202124;
+      --muted: #5f6368;
+      --bg: #f8f9fa;
+      --border: #dadce0;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    /* Navigation */
+    header {
+      background: #fff;
+      border-bottom: 1px solid var(--border);
+      padding: 14px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--text);
+      font-weight: 700;
+      font-size: 18px;
+    }
+    .brand-badge {
+      background: var(--blue);
+      color: #fff;
+      font-size: 11px;
+      padding: 3px 8px;
+      border-radius: 4px;
+      letter-spacing: 0.6px;
+    }
+    nav a {
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 600;
+      margin-left: 18px;
+    }
+    nav a:hover { color: var(--blue); }
+
+    /* Hero */
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 40px 20px;
+    }
+    .hero {
+      background: #fff;
+      border-radius: 12px;
+      padding: 36px 32px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+      border-top: 4px solid var(--blue);
+      text-align: center;
+      margin-bottom: 32px;
+    }
+    .hero h1 {
+      margin: 0 0 12px;
+      font-size: 32px;
+      color: var(--text);
+    }
+    .hero p {
+      max-width: 660px;
+      margin: 0 auto 24px;
+      color: var(--muted);
+      font-size: 16px;
+    }
+    .cta-row {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .btn {
+      display: inline-block;
+      padding: 10px 20px;
+      border-radius: 6px;
+      font-size: 14px;
+      font-weight: 600;
+      text-decoration: none;
+    }
+    .btn-primary { background: var(--blue); color: #fff; }
+    .btn-outline { background: #fff; color: var(--blue); border: 1px solid var(--blue); }
+
+    /* Feature Grid */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 18px;
+      margin-bottom: 36px;
+    }
+    .card {
+      background: #fff;
+      border-radius: 10px;
+      padding: 20px;
+      box-shadow: 0 1px 4px rgba(0,0,0,0.07);
+      border-top: 3px solid var(--blue);
+    }
+    .card.green { border-top-color: var(--green); }
+    .card.yellow { border-top-color: var(--yellow); }
+    .card.red { border-top-color: var(--red); }
+    .card h3 { margin: 0 0 8px; font-size: 16px; }
+    .card p { margin: 0; font-size: 14px; color: var(--muted); }
+
+    /* Navy Inquiry Banner */
+    .banner {
+      background: var(--navy);
+      color: #fff;
+      border-radius: 12px;
+      padding: 28px 32px;
+      text-align: center;
+    }
+    .banner h2 { margin: 0 0 8px; font-size: 20px; }
+    .banner p { margin: 0 0 16px; font-size: 14px; opacity: 0.9; }
+    .banner a {
+      color: #fff;
+      font-weight: 600;
+      text-decoration: underline;
+    }
+
+    footer {
+      text-align: center;
+      padding: 24px 16px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    footer a {
+      color: var(--muted);
+      text-decoration: none;
+      margin: 0 10px;
+    }
+    footer a:hover { color: var(--blue); }
+  </style>
+</head>
+<body>
+  <header>
+    <a href="https://rally4ed.com/" class="brand">
+      <span class="brand-badge">RALLY</span>
+      <span>Pep Picker</span>
+    </a>
+    <nav>
+      <a href="https://rally4ed.com/">All Tools</a>
+      <a href="/pep-picker/privacy.html">Privacy</a>
+      <a href="/pep-picker/terms.html">Terms</a>
+      <a href="mailto:hello@rally4ed.com">Support</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>Pep Picker by Rally</h1>
+      <p>
+        A fast, zero-login classroom spinner, attendance tracker, and random grouper built right into your Chrome Side Panel—with optional, strictly local Google Classroom roster syncing.
+      </p>
+      <div class="cta-row">
+        <a href="https://chromewebstore.google.com/" class="btn btn-primary" target="_blank" rel="noopener">Get Chrome Extension</a>
+        <a href="/pep-picker/privacy.html" class="btn btn-outline">Read Privacy Policy</a>
+      </div>
+    </section>
+
+    <section class="grid">
+      <div class="card">
+        <h3>Three Picker Styles</h3>
+        <p>Switch between the Quick Ticker, Wheel of Fortune canvas spinner, and Price Is Right vertical drum—with synthesized ticks, chimes, and a mute toggle.</p>
+      </div>
+      <div class="card green">
+        <h3>Fair, Weighted Turns</h3>
+        <p>Mark students Answered or Absent on the fly, right-click any roster chip to adjust pick weights (1x, 2x, 0.5x), and hit Unlock All to reset the round.</p>
+      </div>
+      <div class="card yellow">
+        <h3>Instant Random Grouper</h3>
+        <p>Shuffle present students into balanced groups of 2–10 in a single click without manually crossing out absent names.</p>
+      </div>
+      <div class="card red">
+        <h3>Local-Only Privacy</h3>
+        <p>No backend servers, no student logins, and no PII leaving your browser. Sync Google Classroom courses read-only and re-sync in one click.</p>
+      </div>
+    </section>
+
+    <section class="banner">
+      <h2>Need Support or School Rollout Help?</h2>
+      <p>Pep Picker is part of the Rally Education Solutions suite for K–12 teachers.</p>
+      <a href="mailto:hello@rally4ed.com">hello@rally4ed.com</a>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2027 Rally Education Solutions &middot;
+      <a href="https://rally4ed.com/">Home</a>
+      <a href="/pep-picker/privacy.html">Privacy Policy</a>
+      <a href="/pep-picker/terms.html">Terms of Service</a>
+    </p>
+  </footer>
+</body>
+</html>
