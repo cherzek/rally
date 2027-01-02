@@ -3,216 +3,188 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Pep Picker by Rally — Classroom Spinner, Attendance &amp; Grouper</title>
-  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <title>Pep Picker by Rally | Classroom Spinner, Attendance &amp; Grouper</title>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Outfit', 'system-ui', 'sans-serif'] },
+          colors: {
+            rally: {
+              blue: '#1a73e8',
+              green: '#1e8e3e',
+              amber: '#f49c18',
+              violet: '#7c3aed',
+              red: '#d93025',
+              navy: '#222d65'
+            }
+          }
+        }
+      }
+    };
+  </script>
   <style>
-    :root {
-      --blue: #1a73e8;
-      --green: #34a853;
-      --yellow: #fbbc04;
-      --red: #ea4335;
-      --navy: #172554;
-      --text: #202124;
-      --muted: #5f6368;
-      --bg: #f8f9fa;
-      --border: #dadce0;
+    .hero-pattern {
+      background-color: #f8fafc;
+      background-image: radial-gradient(#cbd5e1 1px, transparent 1px);
+      background-size: 24px 24px;
     }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      font-family: 'Segoe UI', Roboto, Arial, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.6;
-    }
-    /* Navigation */
-    header {
-      background: #fff;
-      border-bottom: 1px solid var(--border);
-      padding: 14px 24px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 12px;
-    }
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      text-decoration: none;
-      color: var(--text);
-      font-weight: 700;
-      font-size: 18px;
-    }
-    .brand-badge {
-      background: var(--blue);
-      color: #fff;
-      font-size: 11px;
-      padding: 3px 8px;
-      border-radius: 4px;
-      letter-spacing: 0.6px;
-    }
-    nav a {
-      color: var(--muted);
-      text-decoration: none;
-      font-size: 14px;
-      font-weight: 600;
-      margin-left: 18px;
-    }
-    nav a:hover { color: var(--blue); }
-
-    /* Hero */
-    .container {
-      max-width: 960px;
-      margin: 0 auto;
-      padding: 40px 20px;
-    }
-    .hero {
-      background: #fff;
-      border-radius: 12px;
-      padding: 36px 32px;
-      box-shadow: 0 2px 8px rgba(0,0,0,0.06);
-      border-top: 4px solid var(--blue);
-      text-align: center;
-      margin-bottom: 32px;
-    }
-    .hero h1 {
-      margin: 0 0 12px;
-      font-size: 32px;
-      color: var(--text);
-    }
-    .hero p {
-      max-width: 660px;
-      margin: 0 auto 24px;
-      color: var(--muted);
-      font-size: 16px;
-    }
-    .cta-row {
-      display: flex;
-      justify-content: center;
-      gap: 12px;
-      flex-wrap: wrap;
-    }
-    .btn {
-      display: inline-block;
-      padding: 10px 20px;
-      border-radius: 6px;
-      font-size: 14px;
-      font-weight: 600;
-      text-decoration: none;
-    }
-    .btn-primary { background: var(--blue); color: #fff; }
-    .btn-outline { background: #fff; color: var(--blue); border: 1px solid var(--blue); }
-
-    /* Feature Grid */
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 18px;
-      margin-bottom: 36px;
-    }
-    .card {
-      background: #fff;
-      border-radius: 10px;
-      padding: 20px;
-      box-shadow: 0 1px 4px rgba(0,0,0,0.07);
-      border-top: 3px solid var(--blue);
-    }
-    .card.green { border-top-color: var(--green); }
-    .card.yellow { border-top-color: var(--yellow); }
-    .card.red { border-top-color: var(--red); }
-    .card h3 { margin: 0 0 8px; font-size: 16px; }
-    .card p { margin: 0; font-size: 14px; color: var(--muted); }
-
-    /* Navy Inquiry Banner */
-    .banner {
-      background: var(--navy);
-      color: #fff;
-      border-radius: 12px;
-      padding: 28px 32px;
-      text-align: center;
-    }
-    .banner h2 { margin: 0 0 8px; font-size: 20px; }
-    .banner p { margin: 0 0 16px; font-size: 14px; opacity: 0.9; }
-    .banner a {
-      color: #fff;
-      font-weight: 600;
-      text-decoration: underline;
-    }
-
-    footer {
-      text-align: center;
-      padding: 24px 16px;
-      font-size: 13px;
-      color: var(--muted);
-    }
-    footer a {
-      color: var(--muted);
-      text-decoration: none;
-      margin: 0 10px;
-    }
-    footer a:hover { color: var(--blue); }
   </style>
 </head>
-<body>
-  <header>
-    <a href="https://rally4ed.com/" class="brand">
-      <span class="brand-badge">RALLY</span>
-      <span>Pep Picker</span>
-    </a>
-    <nav>
-      <a href="https://rally4ed.com/">All Tools</a>
-      <a href="/pep-picker/privacy.html">Privacy</a>
-      <a href="/pep-picker/terms.html">Terms</a>
-      <a href="mailto:hello@rally4ed.com">Support</a>
-    </nav>
+<body class="bg-slate-50 text-slate-800 antialiased min-h-screen flex flex-col">
+
+  <!-- Top Brand Accent Bar -->
+  <div class="h-1.5 w-full bg-gradient-to-r from-rally-blue via-rally-green via-rally-amber to-rally-violet"></div>
+
+  <!-- Navbar -->
+  <header class="bg-white/90 backdrop-blur-md border-b border-slate-200 sticky top-0 z-20">
+    <div class="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
+      <a href="https://rally4ed.com/" class="flex items-center gap-2.5 group">
+        <span class="w-9 h-9 rounded-xl bg-gradient-to-br from-rally-blue to-rally-navy text-white flex items-center justify-center font-extrabold text-lg shadow-sm group-hover:scale-105 transition">R</span>
+        <div class="leading-tight">
+          <span class="font-bold text-slate-900 text-lg tracking-tight">Rally</span>
+          <span class="text-xs font-medium text-slate-500 block -mt-1">Pep Picker</span>
+        </div>
+      </a>
+      <nav class="hidden sm:flex items-center gap-6 text-sm font-medium text-slate-600">
+        <a href="https://rally4ed.com/" class="hover:text-rally-blue transition">All Tools</a>
+        <a href="/pep-picker/" class="text-rally-blue font-semibold">Overview</a>
+        <a href="/pep-picker/privacy.html" class="hover:text-rally-blue transition">Privacy</a>
+        <a href="/pep-picker/terms.html" class="hover:text-rally-blue transition">Terms</a>
+        <a href="mailto:hello@rally4ed.com" class="px-4 py-2 rounded-xl bg-rally-blue text-white hover:bg-blue-700 transition shadow-sm">Support</a>
+      </nav>
+    </div>
   </header>
 
-  <main class="container">
-    <section class="hero">
-      <h1>Pep Picker by Rally</h1>
-      <p>
-        A fast, zero-login classroom spinner, attendance tracker, and random grouper built right into your Chrome Side Panel—with optional, strictly local Google Classroom roster syncing.
-      </p>
-      <div class="cta-row">
-        <a href="https://chromewebstore.google.com/" class="btn btn-primary" target="_blank" rel="noopener">Get Chrome Extension</a>
-        <a href="/pep-picker/privacy.html" class="btn btn-outline">Read Privacy Policy</a>
+  <!-- Hero -->
+  <main class="flex-1">
+    <section class="hero-pattern border-b border-slate-200/80">
+      <div class="max-w-5xl mx-auto px-6 pt-14 pb-16 text-center">
+        <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white text-rally-green text-xs font-semibold border border-emerald-200 shadow-sm mb-6">
+          <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+          Chrome Extension &bull; Side Panel Utility
+        </span>
+        <h1 class="text-4xl sm:text-5xl font-extrabold text-slate-900 tracking-tight leading-[1.12]">
+          Pep Picker by Rally
+        </h1>
+        <p class="mt-5 text-lg text-slate-600 max-w-2xl mx-auto leading-relaxed">
+          A fast, zero-login classroom spinner, attendance tracker, and random grouper built right into your Chrome Side Panel—with optional, strictly local Google Classroom roster syncing.
+        </p>
+        <div class="mt-8 flex flex-wrap justify-center gap-3">
+          <a href="https://chromewebstore.google.com/" target="_blank" rel="noopener noreferrer" class="px-6 py-3 rounded-xl bg-rally-blue text-white font-semibold hover:bg-blue-700 hover:-translate-y-0.5 transition shadow-md shadow-blue-500/20">
+            Get Chrome Extension
+          </a>
+          <a href="/pep-picker/privacy.html" class="px-6 py-3 rounded-xl bg-white text-slate-800 font-semibold border-2 border-slate-200 hover:border-rally-navy hover:-translate-y-0.5 transition shadow-sm">
+            Read Privacy Policy
+          </a>
+        </div>
       </div>
     </section>
 
-    <section class="grid">
-      <div class="card">
-        <h3>Three Picker Styles</h3>
-        <p>Switch between the Quick Ticker, Wheel of Fortune canvas spinner, and Price Is Right vertical drum—with synthesized ticks, chimes, and a mute toggle.</p>
+    <!-- Feature Grid -->
+    <section class="max-w-6xl mx-auto px-6 py-14">
+      <div class="mb-8">
+        <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 tracking-tight">Built for Real Classroom Flow</h2>
+        <p class="text-slate-600 text-sm mt-1">Everything you need for fair calling, quick grouping, and local-only privacy.</p>
       </div>
-      <div class="card green">
-        <h3>Fair, Weighted Turns</h3>
-        <p>Mark students Answered or Absent on the fly, right-click any roster chip to adjust pick weights (1x, 2x, 0.5x), and hit Unlock All to reset the round.</p>
-      </div>
-      <div class="card yellow">
-        <h3>Instant Random Grouper</h3>
-        <p>Shuffle present students into balanced groups of 2–10 in a single click without manually crossing out absent names.</p>
-      </div>
-      <div class="card red">
-        <h3>Local-Only Privacy</h3>
-        <p>No backend servers, no student logins, and no PII leaving your browser. Sync Google Classroom courses read-only and re-sync in one click.</p>
+
+      <div class="grid gap-6 md:grid-cols-2 lg:grid-cols-4">
+        <!-- Feature 1 (Blue) -->
+        <div class="bg-white rounded-2xl p-6 border-2 border-blue-500/80 shadow-sm hover:shadow-lg hover:shadow-blue-500/10 hover:-translate-y-0.5 transition flex flex-col">
+          <span class="w-11 h-11 rounded-xl bg-blue-50 text-rally-blue flex items-center justify-center border border-blue-100 mb-4">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <circle cx="12" cy="12" r="9"></circle>
+              <path stroke-linecap="round" d="M12 12l4-4M12 3v3M21 12h-3M12 21v-3M3 12h3"></path>
+            </svg>
+          </span>
+          <h3 class="text-lg font-bold text-slate-900">Three Picker Styles</h3>
+          <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+            Switch between the Quick Ticker, Wheel of Fortune canvas spinner, and Price Is Right vertical drum—with synthesized ticks, chimes, and a mute toggle.
+          </p>
+        </div>
+
+        <!-- Feature 2 (Green) -->
+        <div class="bg-white rounded-2xl p-6 border-2 border-emerald-500/80 shadow-sm hover:shadow-lg hover:shadow-emerald-500/10 hover:-translate-y-0.5 transition flex flex-col">
+          <span class="w-11 h-11 rounded-xl bg-emerald-50 text-rally-green flex items-center justify-center border border-emerald-100 mb-4">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4"></path>
+              <circle cx="12" cy="12" r="9"></circle>
+            </svg>
+          </span>
+          <h3 class="text-lg font-bold text-slate-900">Fair, Weighted Turns</h3>
+          <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+            Mark students Answered or Absent on the fly, right-click any roster chip to adjust pick weights (1x, 2x, 0.5x), and hit Unlock All to reset the round.
+          </p>
+        </div>
+
+        <!-- Feature 3 (Amber) -->
+        <div class="bg-white rounded-2xl p-6 border-2 border-amber-500/80 shadow-sm hover:shadow-lg hover:shadow-amber-500/10 hover:-translate-y-0.5 transition flex flex-col">
+          <span class="w-11 h-11 rounded-xl bg-amber-50 text-amber-600 flex items-center justify-center border border-amber-100 mb-4">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <circle cx="9" cy="8" r="3"></circle>
+              <circle cx="16" cy="9" r="2.5"></circle>
+              <path stroke-linecap="round" d="M3.5 19c.6-3.2 2.8-5 5.5-5s4.9 1.8 5.5 5"></path>
+              <path stroke-linecap="round" d="M14.5 15c1.8-.3 3.9.9 4.5 4"></path>
+            </svg>
+          </span>
+          <h3 class="text-lg font-bold text-slate-900">Instant Random Grouper</h3>
+          <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+            Shuffle present students into balanced groups of 2–10 in a single click without manually crossing out absent names.
+          </p>
+        </div>
+
+        <!-- Feature 4 (Red) -->
+        <div class="bg-white rounded-2xl p-6 border-2 border-red-500/80 shadow-sm hover:shadow-lg hover:shadow-red-500/10 hover:-translate-y-0.5 transition flex flex-col">
+          <span class="w-11 h-11 rounded-xl bg-red-50 text-rally-red flex items-center justify-center border border-red-100 mb-4">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 3l7 4v5c0 5-3.5 8.5-7 9-3.5-.5-7-4-7-9V7l7-4z"></path>
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9.5 12l1.8 1.8 3.2-3.6"></path>
+            </svg>
+          </span>
+          <h3 class="text-lg font-bold text-slate-900">Local-Only Privacy</h3>
+          <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+            No backend servers, no student logins, and no PII leaving your browser. Sync Google Classroom courses read-only and re-sync in one click.
+          </p>
+        </div>
       </div>
     </section>
 
-    <section class="banner">
-      <h2>Need Support or School Rollout Help?</h2>
-      <p>Pep Picker is part of the Rally Education Solutions suite for K–12 teachers.</p>
-      <a href="mailto:hello@rally4ed.com">hello@rally4ed.com</a>
+    <!-- Navy Inquiry Banner -->
+    <section class="max-w-6xl mx-auto px-6 py-6 pb-20">
+      <div class="bg-gradient-to-br from-rally-navy to-slate-900 text-white rounded-3xl shadow-xl p-8 sm:p-12 flex flex-col md:flex-row items-start md:items-center justify-between gap-8 border border-slate-700/50">
+        <div class="max-w-2xl">
+          <span class="text-xs font-semibold px-3 py-1 rounded-full bg-white/10 text-blue-200 border border-white/15">
+            Support &amp; Rollout
+          </span>
+          <h2 class="text-2xl sm:text-3xl font-bold mt-4 tracking-tight">Need Support or School Rollout Help?</h2>
+          <p class="text-sm sm:text-base text-slate-300 mt-3 leading-relaxed">
+            Pep Picker is part of the Rally Education Solutions suite for K–12 teachers. Reach out for documentation, district reviews, or troubleshooting.
+          </p>
+        </div>
+        <a href="mailto:hello@rally4ed.com?subject=Pep%20Picker%20Support%20-%20Rally%20Education%20Solutions" class="px-6 py-3.5 rounded-xl bg-white text-rally-navy font-bold hover:bg-blue-50 hover:-translate-y-0.5 transition shadow-md text-center text-sm shrink-0">
+          hello@rally4ed.com
+        </a>
+      </div>
     </section>
   </main>
 
-  <footer>
-    <p>&copy; 2027 Rally Education Solutions &middot;
-      <a href="https://rally4ed.com/">Home</a>
-      <a href="/pep-picker/privacy.html">Privacy Policy</a>
-      <a href="/pep-picker/terms.html">Terms of Service</a>
-    </p>
+  <!-- Footer -->
+  <footer class="bg-white border-t border-slate-200">
+    <div class="max-w-6xl mx-auto px-6 py-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-slate-500">
+      <p>&copy; 2027 Rally Education Solutions &bull; Built for Educators, by Educators.</p>
+      <div class="flex items-center gap-5">
+        <a href="https://rally4ed.com/" class="hover:text-slate-800 transition">Home</a>
+        <a href="/pep-picker/privacy.html" class="hover:text-slate-800 transition">Privacy Policy</a>
+        <a href="/pep-picker/terms.html" class="hover:text-slate-800 transition">Terms of Service</a>
+        <a href="mailto:hello@rally4ed.com" class="hover:text-slate-800 transition">hello@rally4ed.com</a>
+      </div>
+    </div>
   </footer>
+
 </body>
 </html>
