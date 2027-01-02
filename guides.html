@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Teacher Guides &amp; Resources | Rally Education Solutions</title>
+  <meta name="description" content="Practical K–12 classroom guides on ICT co-teaching seating charts, Google Sheets PBIS tracking, and parent-teacher conference scheduling." />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Outfit', 'system-ui', 'sans-serif'] },
+          colors: {
+            rally: {
+              blue: '#1a73e8',
+              green: '#1e8e3e',
+              amber: '#f49c18',
+              violet: '#7c3aed',
+              red: '#d93025',
+              navy: '#222d65'
+            }
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    .hero-pattern {
+      background-color: #f8fafc;
+      background-image: radial-gradient(#cbd5e1 1px, transparent 1px);
+      background-size: 24px 24px;
+    }
+    html {
+      scroll-behavior: smooth;
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased min-h-screen flex flex-col">
+
+  <!-- Top Brand Accent Bar -->
+  <div class="h-1.5 w-full bg-gradient-to-r from-rally-blue via-rally-green via-rally-amber to-rally-violet"></div>
+
+  <!-- Navbar -->
+  <header class="bg-white/90 backdrop-blur-md border-b border-slate-200 sticky top-0 z-20">
+    <div class="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-2.5 group">
+        <span class="w-9 h-9 rounded-xl bg-gradient-to-br from-rally-blue to-rally-navy text-white flex items-center justify-center font-extrabold text-lg shadow-sm group-hover:scale-105 transition">R</span>
+        <div class="leading-tight">
+          <span class="font-bold text-slate-900 text-lg tracking-tight">Rally</span>
+          <span class="text-xs font-medium text-slate-500 block -mt-1">Education Solutions</span>
+        </div>
+      </a>
+      <nav class="hidden sm:flex items-center gap-6 text-sm font-medium text-slate-600">
+        <a href="index.html#live-tools" class="hover:text-rally-blue transition">Live Tools</a>
+        <a href="guides.html" class="text-rally-blue font-semibold">Guides</a>
+        <a href="index.html#roadmap" class="hover:text-rally-blue transition">In Development</a>
+        <a href="index.html#consulting" class="hover:text-rally-blue transition">Consulting</a>
+        <a href="privacy.html" class="hover:text-rally-blue transition">Privacy</a>
+        <a href="terms.html" class="hover:text-rally-blue transition">Terms</a>
+        <a href="mailto:hello@rally4ed.com" class="px-4 py-2 rounded-xl bg-rally-blue text-white hover:bg-blue-700 transition shadow-sm">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Header -->
+  <section class="hero-pattern border-b border-slate-200/80">
+    <div class="max-w-4xl mx-auto px-6 py-12 text-center">
+      <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white text-rally-blue text-xs font-semibold border border-blue-200 shadow-sm">
+        Educator Resource Library
+      </span>
+      <h1 class="text-3xl sm:text-5xl font-extrabold text-slate-900 tracking-tight mt-4">
+        Teacher Guides &amp; Playbooks
+      </h1>
+      <p class="text-base text-slate-600 mt-3 max-w-2xl mx-auto leading-relaxed">
+        Practical, classroom-tested strategies for seating charts, positive behavior systems, and family communication—written by K–12 educators.
+      </p>
+      <!-- Jump Links -->
+      <div class="mt-6 flex flex-wrap justify-center gap-2.5 text-sm">
+        <a href="#ict-seating" class="px-3.5 py-1.5 rounded-full bg-white border border-blue-200 text-rally-blue font-medium hover:bg-blue-50 transition">ICT Seating Charts</a>
+        <a href="#pbis-tracking" class="px-3.5 py-1.5 rounded-full bg-white border border-emerald-200 text-rally-green font-medium hover:bg-emerald-50 transition">PBIS in Google Sheets</a>
+        <a href="#conference-nights" class="px-3.5 py-1.5 rounded-full bg-white border border-violet-200 text-rally-violet font-medium hover:bg-violet-50 transition">Conference Scheduling</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Content -->
+  <main class="flex-1 max-w-4xl w-full mx-auto px-6 py-12 pb-20 space-y-10">
+
+    <!-- Article 1: ICT Seating Charts -->
+    <article id="ict-seating" class="bg-white rounded-2xl border-2 border-blue-200/80 shadow-sm p-8 sm:p-10">
+      <div class="flex flex-wrap items-center gap-2.5 mb-3">
+        <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-blue-50 text-rally-blue border border-blue-100">Classroom Management</span>
+        <span class="text-xs text-slate-500">4 min read &bull; Pairs with <a href="https://felix.rally4ed.com" class="text-rally-blue hover:underline font-medium">Felix</a></span>
+      </div>
+      <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 tracking-tight">
+        Best Practices for Building ICT Co-Teaching Seating Charts
+      </h2>
+      <div class="mt-5 space-y-4 text-slate-600 leading-relaxed text-[15px]">
+        <p>
+          In an Integrated Co-Teaching (ICT) classroom, a seating chart is much more than a list of where students sit—it is the foundation of how both teachers circulate, differentiate, and support students seamlessly without drawing unwanted attention to anyone&rsquo;s IEP or learning profile.
+        </p>
+        <h3 class="text-lg font-bold text-slate-900 pt-2">1. Avoid Clustering Students by Need</h3>
+        <p>
+          A common mistake early in the year is seating every student who receives extra support at one back table so the special education teacher can stay in one spot. That inadvertently labels students and limits peer modeling. Instead, aim for <strong>intentional heterogeneity</strong>: distribute students across the room in balanced pairs or quads, keeping support needs close enough for an efficient circulation loop. Research on co-teaching models consistently highlights that flexible, inclusive grouping helps both educators share responsibility for the entire class.<sup><a href="#fn-1-1" class="text-rally-blue font-semibold hover:underline ml-0.5">1</a></sup>
+        </p>
+        <h3 class="text-lg font-bold text-slate-900 pt-2">2. Prioritize Line of Sight and Sensory Needs First</h3>
+        <p>
+          Before balancing academic levels or social pairings, lock in your non-negotiables—a practice closely aligned with Universal Design for Learning (UDL) guidelines for minimizing distractions and optimizing access:<sup><a href="#fn-1-2" class="text-rally-blue font-semibold hover:underline ml-0.5">2</a></sup>
+        </p>
+        <ul class="list-disc pl-5 space-y-1.5">
+          <li><strong>Preferential seating</strong> for students who need clear sightlines to the board or minimal hallway distractions.</li>
+          <li><strong>High-traffic clearance</strong> for students who benefit from quick movement breaks or quiet check-ins with either co-teacher.</li>
+          <li><strong>Separation pairs</strong> placed with clear visual buffers rather than simply across a narrow aisle where eye contact still triggers side conversations.</li>
+        </ul>
+        <h3 class="text-lg font-bold text-slate-900 pt-2">3. Build a 2-Minute Reset Routine</h3>
+        <p>
+          Seating charts should evolve with your class, especially at the end of a unit or grading period. Keep your roster in a clean CSV format (first name or initials, seating constraints, and partner preferences) so you can generate a fresh, balanced layout in minutes instead of spending your Sunday afternoon dragging boxes around a slide deck.
+        </p>
+        <p class="pt-2 text-sm bg-blue-50/70 border border-blue-100 rounded-xl p-4 text-slate-700">
+          <strong>Try it with Felix:</strong> Our free seating chart generator, <a href="https://felix.rally4ed.com" class="text-rally-blue font-semibold hover:underline">Felix</a>, lets you import a CSV roster, save layouts locally in your browser, and quickly rearrange ICT groups with drag-and-drop simplicity.
+        </p>
+
+        <!-- Footnotes -->
+        <div class="mt-6 pt-5 border-t border-slate-100 text-xs text-slate-500 space-y-1.5">
+          <p class="font-semibold uppercase tracking-wider text-slate-400 text-[10px] mb-2">Sources &amp; Further Reading</p>
+          <p id="fn-1-1">
+            <strong>1.</strong> Friend, M., &amp; Cook, L. (2017). <em>Interactions: Collaboration Skills for School Professionals</em> (8th ed.). Pearson. (Foundational overview of co-teaching models and flexible grouping.)
+          </p>
+          <p id="fn-1-2">
+            <strong>2.</strong> CAST (2024). <a href="https://udlguidelines.cast.org/" target="_blank" rel="noopener noreferrer" class="text-rally-blue hover:underline">Universal Design for Learning Guidelines version 3.0</a> — Optimizing relevance, minimizing threats and distractions, and supporting physical access.
+          </p>
+        </div>
+      </div>
+    </article>
+
+    <!-- Article 2: PBIS Tracking in Google Sheets -->
+    <article id="pbis-tracking" class="bg-white rounded-2xl border-2 border-emerald-200/80 shadow-sm p-8 sm:p-10">
+      <div class="flex flex-wrap items-center gap-2.5 mb-3">
+        <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-emerald-50 text-rally-green border border-emerald-100">School Culture &amp; PBIS</span>
+        <span class="text-xs text-slate-500">4 min read &bull; Pairs with <a href="https://cherzek.github.io/pep-lite/" class="text-rally-green hover:underline font-medium">Pep Lite</a></span>
+      </div>
+      <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 tracking-tight">
+        Setting Up a Low-Friction PBIS Token Economy in Google Sheets
+      </h2>
+      <div class="mt-5 space-y-4 text-slate-600 leading-relaxed text-[15px]">
+        <p>
+          Positive Behavioral Interventions and Supports (PBIS) systems succeed when recognizing good choices is faster than correcting off-task behavior. When teachers have to click through three menus or juggle paper tickets in their pockets, consistency fades by October.
+        </p>
+        <h3 class="text-lg font-bold text-slate-900 pt-2">1. Keep Point Categories Short and Concrete</h3>
+        <p>
+          Stick to 3 to 5 clear categories tied directly to your school&rsquo;s core values (for example: <em>Prepared</em>, <em>Respectful</em>, <em>Collaborative</em>, and <em>Perseverance</em>). The Center on PBIS recommends limiting school-wide expectations to a small, memorable set of positively stated behaviors so students and staff share a common language.<sup><a href="#fn-2-1" class="text-rally-green font-semibold hover:underline ml-0.5">1</a></sup>
+        </p>
+        <h3 class="text-lg font-bold text-slate-900 pt-2">2. Mix Instant Wins with Long-Term Rewards</h3>
+        <p>
+          Behavior-specific praise paired with timely reinforcement builds lasting classroom momentum.<sup><a href="#fn-2-2" class="text-rally-green font-semibold hover:underline ml-0.5">2</a></sup> The best school stores balance low-cost, zero-budget privileges with larger milestones:
+        </p>
+        <ul class="list-disc pl-5 space-y-1.5">
+          <li><strong>Quick wins (5–10 points):</strong> DJ a clean-up song, pick a flexible seat for the period, or grab a homework pass extension.</li>
+          <li><strong>Mid-tier rewards (25–50 points):</strong> Positive phone call or email home, lunch bunch with a friend, or bonus school-store merch.</li>
+          <li><strong>Class-wide goals:</strong> Pool individual points toward a shared milestone so every student roots for their classmates.</li>
+        </ul>
+        <h3 class="text-lg font-bold text-slate-900 pt-2">3. Own Your Data Inside Google Drive</h3>
+        <p>
+          Running your ledger inside Google Sheets gives your team complete ownership, easy CSV exports for grade-level meetings, and zero extra district software approvals. Using simple digital vouchers prevents lost paper tickets and lets you track redemption history in one tab.
+        </p>
+        <p class="pt-2 text-sm bg-emerald-50/70 border border-emerald-100 rounded-xl p-4 text-slate-700">
+          <strong>Try it with Pep Lite:</strong> <a href="https://cherzek.github.io/pep-lite/" class="text-rally-green font-semibold hover:underline">Pep Lite</a> adds lightweight PBIS point tracking and digital voucher redemption directly on top of your own Google Sheets.
+        </p>
+
+        <!-- Footnotes -->
+        <div class="mt-6 pt-5 border-t border-slate-100 text-xs text-slate-500 space-y-1.5">
+          <p class="font-semibold uppercase tracking-wider text-slate-400 text-[10px] mb-2">Sources &amp; Further Reading</p>
+          <p id="fn-2-1">
+            <strong>1.</strong> Center on PBIS. <a href="https://www.pbis.org/topics/school-wide" target="_blank" rel="noopener noreferrer" class="text-rally-green hover:underline">Tier 1 School-Wide PBIS Practices</a> — Defining 3–5 positively stated expectations and consistent acknowledgment systems.
+          </p>
+          <p id="fn-2-2">
+            <strong>2.</strong> Center on PBIS (2022). <a href="https://www.pbis.org/resource/supporting-and-responding-to-students-social-emotional-and-behavioral-needs" target="_blank" rel="noopener noreferrer" class="text-rally-green hover:underline">Supporting and Responding to Students&rsquo; Social, Emotional, and Behavioral Needs</a> — Evidence-based strategies including behavior-specific praise.
+          </p>
+        </div>
+      </div>
+    </article>
+
+    <!-- Article 3: Parent-Teacher Conference Nights -->
+    <article id="conference-nights" class="bg-white rounded-2xl border-2 border-violet-200/80 shadow-sm p-8 sm:p-10">
+      <div class="flex flex-wrap items-center gap-2.5 mb-3">
+        <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-violet-50 text-rally-violet border border-violet-100">Family Engagement</span>
+        <span class="text-xs text-slate-500">3 min read &bull; Pairs with <a href="https://cherzek.github.io/booky-portal/" class="text-rally-violet hover:underline font-medium">Booky Scheduler</a></span>
+      </div>
+      <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 tracking-tight">
+        How to Run Stress-Free Parent-Teacher Conference Nights
+      </h2>
+      <div class="mt-5 space-y-4 text-slate-600 leading-relaxed text-[15px]">
+        <p>
+          Parent-teacher conference nights are one of the highest-impact moments on the school calendar—and one of the most exhausting when families are stuck waiting in long hallway lines or double-booked across teachers.
+        </p>
+        <h3 class="text-lg font-bold text-slate-900 pt-2">1. Standardize Slot Lengths with Built-In Buffers</h3>
+        <p>
+          Short <strong>10- to 12-minute slots</strong> keep the evening moving while giving enough time to celebrate strengths, review one concrete piece of student work, and agree on a next step. Leaving a single 10-minute buffer block once per hour helps teachers reset and keeps appointments from cascading 30 minutes behind schedule.
+        </p>
+        <h3 class="text-lg font-bold text-slate-900 pt-2">2. Give Families One Simple Link</h3>
+        <p>
+          Reducing logistical friction directly improves attendance.<sup><a href="#fn-3-1" class="text-rally-violet font-semibold hover:underline ml-0.5">1</a></sup> Avoid sending families separate sign-up sheets for every subject. A single school-wide portal synced to Google Sheets lets parents book back-to-back slots without creating accounts or remembering passwords, and gives staff an instant, printable roster before the bell rings.
+        </p>
+        <h3 class="text-lg font-bold text-slate-900 pt-2">3. End Every Conference with One Shared Action</h3>
+        <p>
+          Family-engagement research shows that two-way conversations centered on specific student work and shared next steps build far stronger trust than one-way progress lectures.<sup><a href="#fn-3-2" class="text-rally-violet font-semibold hover:underline ml-0.5">2</a></sup> Write down one home habit (e.g., checking the weekly agenda every Thursday) and one classroom support you will provide, then follow up with a quick summary note if needed.
+        </p>
+        <p class="pt-2 text-sm bg-violet-50/70 border border-violet-100 rounded-xl p-4 text-slate-700">
+          <strong>Try it with Booky Scheduler:</strong> <a href="https://cherzek.github.io/booky-portal/" class="text-rally-violet font-semibold hover:underline">Booky Scheduler</a> streamlines school-wide parent-teacher conference booking and syncs every reservation directly into Google Sheets.
+        </p>
+
+        <!-- Footnotes -->
+        <div class="mt-6 pt-5 border-t border-slate-100 text-xs text-slate-500 space-y-1.5">
+          <p class="font-semibold uppercase tracking-wider text-slate-400 text-[10px] mb-2">Sources &amp; Further Reading</p>
+          <p id="fn-3-1">
+            <strong>1.</strong> Harvard Graduate School of Education — Global Family Research Project. <a href="https://globalfrp.org/" target="_blank" rel="noopener noreferrer" class="text-rally-violet hover:underline">Family-School Partnership Resources</a> — Research on accessible, low-barrier family communication.
+          </p>
+          <p id="fn-3-2">
+            <strong>2.</strong> Mapp, K. L., &amp; Bergman, E. (2019). <em>Dual Capacity-Building Framework for Family-School Partnerships</em> (Version 2). U.S. Department of Education / SEDL.
+          </p>
+        </div>
+      </div>
+    </article>
+
+    <!-- Bottom CTA -->
+    <section class="bg-gradient-to-br from-rally-navy to-slate-900 text-white rounded-3xl shadow-lg p-8 sm:p-10 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6">
+      <div>
+        <h2 class="text-xl sm:text-2xl font-bold tracking-tight">Want a guide or PD session for your school?</h2>
+        <p class="text-sm text-slate-300 mt-1.5">
+          We partner with K–12 teams on Google Workspace automation, AI workflows, and practical classroom systems.
+        </p>
+      </div>
+      <a href="mailto:hello@rally4ed.com?subject=Guide%20or%20PD%20Request%20-%20Rally%20Education%20Solutions" class="px-5 py-3 rounded-xl bg-white text-rally-navy font-bold hover:bg-blue-50 transition shadow-sm text-sm shrink-0">
+        Email Us
+      </a>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-white border-t border-slate-200">
+    <div class="max-w-6xl mx-auto px-6 py-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-slate-500">
+      <p>&copy; 2026 Rally Education Solutions &bull; Built for Educators, by Educators.</p>
+      <div class="flex items-center gap-5">
+        <a href="guides.html" class="text-slate-900 font-semibold">Guides</a>
+        <a href="privacy.html" class="hover:text-slate-800 transition">Privacy Policy</a>
+        <a href="terms.html" class="hover:text-slate-800 transition">Terms of Service</a>
+        <a href="mailto:hello@rally4ed.com" class="hover:text-slate-800 transition">hello@rally4ed.com</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
